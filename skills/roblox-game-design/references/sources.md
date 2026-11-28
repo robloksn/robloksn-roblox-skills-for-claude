@@ -59,3 +59,34 @@ YouTube transcript tools (for later, with network access to YouTube):
 - https://github.com/JustCodeIt7/ytdl_summarizer (yt-dlp + local faster-whisper)
 
 Star counts and activity came from aggregator pages and were not checked on GitHub.
+
+## Round 2: web search (snippets only; pages not opened)
+Retention and onboarding
+- GameAnalytics 2026 Roblox Benchmark Report (median D1 10.3%, D7 1.6%, D30 0.5%): https://www.gameanalytics.com/reports/2026-roblox-report
+- Roblox retention docs: https://create.roblox.com/docs/production/analytics/retention
+- Roblox onboarding docs: https://create.roblox.com/docs/production/game-design/onboarding
+- Genre benchmark sites (conflicting, unverified): https://bloxg.com/statistics/roblox-retention-benchmarks , https://rolearn.dev/guidance/first-week-retention-optimization/
+
+Stock systems
+- Reverse engineering the Grow a Garden stock system (DevForum): https://devforum.roblox.com/t/reverse-engineering-on-how-the-stock-system-in-grow-a-garden-works/3767345
+- Fan guides on restock timing: https://nerdschalk.com/grow-a-garden-2-shop-restock-times/ , https://allthings.how/grow-a-garden-2-stock-predictor-how-restock-timing-works/
+
+Monetization and policy
+- Paid random items policy: https://create.roblox.com/docs/production/monetization/paid-random-items
+- Third-party 2026 monetization guides: https://rowatcher.com/news/roblox-monetization-strategies-that-actually-work-in-2026 , https://rolearn.dev/trend-reports/roblox-monetization-trends-devex-creator-rewards/
+
+UI
+- Adaptive design guidelines: https://create.roblox.com/docs/production/publishing/adaptive-design
+- Position and size UI objects: https://create.roblox.com/docs/ui/cross-platform-design
+- DevForum UI tips: https://devforum.roblox.com/t/3074034
+
+Egg / gacha mechanics
+- Weighted egg system thread: https://devforum.roblox.com/t/help-on-a-random-chance-feature-egg-hatching-system/873006
+- How popular games code rarity: https://devforum.roblox.com/t/how-do-popular-games-code-their-rarity-system/3253448
+- Layered rarity example (Bubble Gum Simulator Infinity): https://www.sportskeeda.com/roblox-news/infinity-egg-bubble-gum-simulator-infinity-how-hatch-hatch-rates
+
+Game feel
+- Game feel overview: https://en.wikipedia.org/wiki/Game_feel
+- GDC Europe 2012 "Juice It or Lose It" (Jonasson and Purho): referenced by search results, video not located.
+
+Still not found: idle-game reward schedules/offline progression sources beyond the 2015 GDC idle talk; any developer postmortem or retention data for Grow a Garden; reveal-animation design sources.
